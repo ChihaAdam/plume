@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_new_chat"
+        android:icon="@drawable/ic_add"
+        android:title="@string/new_chat"
+        android:enabled="false"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_chat_list"
+        android:icon="@drawable/ic_history"
+        android:title="@string/chat_history"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_contact_dev"
+        android:icon="@drawable/ic_email"
+        android:title="@string/contact_dev"
+        app:showAsAction="never" />
+</menu>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Plume</string>
+    <string name="welcome_title">Plume</string>
+    <string name="welcome_subtitle">Start a conversation to begin</string>
+    <string name="input_hint">Type a message&#8230;</string>
+    <string name="send">Send</string>
+    <string name="new_chat">New chat</string>
+    <string name="chat_history">Chat history</string>
+    <string name="contact_dev">Contact developer</string>
+    <string name="no_email_app">No email app installed</string>
+    <string name="no_chats">No saved chats yet</string>
+    <string name="delete_chat">Delete chat</string>
+    <string name="delete_chat_confirm">Are you sure you want to delete this chat?</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="typing">Plume is thinking&#8230;</string>
+    <string name="title_saved_chats">Saved Chats</string>
+</resources>

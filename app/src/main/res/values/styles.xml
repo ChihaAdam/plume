@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="PlumeMessageText" parent="">
+        <item name="android:textSize">@dimen/text_size_message</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+    <style name="PlumeMessageText.User">
+        <item name="android:textColor">@color/user_bubble_text</item>
+    </style>
+    <style name="PlumeMessageText.Assistant">
+        <item name="android:textColor">@color/assistant_bubble_text</item>
+    </style>
+    <style name="PlumeTimestamp" parent="">
+        <item name="android:textSize">@dimen/text_size_timestamp</item>
+    </style>
+    <style name="PlumeTimestamp.User">
+        <item name="android:textColor">@color/user_timestamp_text</item>
+    </style>
+    <style name="PlumeTimestamp.Assistant">
+        <item name="android:textColor">@color/assistant_timestamp_text</item>
+    </style>
+</resources>
